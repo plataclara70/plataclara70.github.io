@@ -129,7 +129,7 @@ function calc(){
 
 // ---------- Imagen para compartir ----------
 var LAST=null,TIKTOK="https://www.tiktok.com/@plata_clara70";
-var SITE=(/^https:/.test(location.protocol)&&!/claude/.test(location.host))?location.href.split("#")[0]:"https://adanmarcos.github.io/plata-clara/";
+var SITE=(/^https:/.test(location.protocol)&&!/claude/.test(location.host))?location.href.split("#")[0]:"https://plataclara70.github.io/";
 function shareText(){
   return "Ya sé cuándo salgo de mis deudas: "+dateIn(LAST.months)+" 💪\nCalcula las tuyas gratis: "+SITE+"\n\nSigue a Plata Clara en TikTok para más tips de plata: "+TIKTOK;
 }
